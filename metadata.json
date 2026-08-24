@@ -1,0 +1,6 @@
+{
+  "name": "Indicator - Fallot Risk of Reoperation",
+  "description": "Calculates the 10-year mortality risk score for patients with repaired Tetralogy of Fallot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
